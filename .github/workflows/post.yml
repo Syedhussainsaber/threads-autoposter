@@ -1,0 +1,40 @@
+name: Post to Threads
+on:
+  schedule:
+    # Every 15 min, 12:00-20:59 UTC: covers the 08:30-15:00 US Eastern slots in both EST and EDT.
+    - cron: '*/15 12-20 * * *'
+  workflow_dispatch:
+    inputs:
+      now:
+        description: 'Post the next infographic right away (ignores the slot clock)'
+        type: boolean
+        default: false
+concurrency:
+  group: threads-post
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post next infographic if a slot is due
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/images
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node post_next.js ${{ inputs.now && '--now' || '' }}
+      - name: Save posted log
+        if: always()
+        run: |
+          git config user.name "threads-autoposter"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/posted.json data/state.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Posted log update" && git pull --rebase && git push)

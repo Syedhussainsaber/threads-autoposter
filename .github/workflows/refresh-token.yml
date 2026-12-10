@@ -1,0 +1,28 @@
+name: Refresh Threads token
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # every Monday; tokens last 60 days
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh and store the token
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+        run: |
+          set -o pipefail
+          node refresh_token.js | gh secret set THREADS_ACCESS_TOKEN --repo "${{ github.repository }}"
+      - name: Open an issue if the refresh failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --repo "${{ github.repository }}" --title "Threads token refresh failed" --body "@Syedhussainsaber the weekly Threads token refresh failed. Posting will stop when the token expires. Generate a new token and update the THREADS_ACCESS_TOKEN secret."
