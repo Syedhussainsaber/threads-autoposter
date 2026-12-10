@@ -1,13 +1,13 @@
 # Threads infographic autoposter
 
-Posts 5 GraviPoint infographics a day to Threads (@syedhussainsaber) for a US audience.
+Posts 8 GraviPoint infographics a day to Threads (@syedhussainsaber) for a US audience.
 It's free: the official Threads API plus GitHub Actions. Posting runs in the cloud, so the laptop can be off.
 
 ## How it works
 
 - `images/` holds the infographics, and `data/captions_src.js` holds each caption and its topic tag.
 - `node build_queue.js` checks every caption (500-char limit, one valid topic tag, image present) and writes `data/queue.json`. The queue is mixed so each day covers different topics.
-- `.github/workflows/post.yml` runs every 15 minutes. It posts the next infographic when one of these US Eastern slots comes due: **8:30, 10:00, 11:30 AM, 1:00 and 3:00 PM**. In IST that's 7:00 PM, 8:30 PM, 10:00 PM, 11:30 PM and 1:30 AM (one hour earlier from March to November).
+- `.github/workflows/post.yml` runs every 15 minutes. It posts the next infographic when one of these US Eastern slots comes due: **7:30, 8:30, 9:30, 10:30, 11:30 AM, 12:30, 2:00 and 4:00 PM**. In IST that's 6:00, 7:00, 8:00, 9:00, 10:00 and 11:00 PM, then 12:30 and 2:30 AM (one hour earlier from March to November).
 - `data/posted.json` records every post, so nothing repeats. It's committed back to the repo after each run.
 - When 3 days or fewer of infographics are left, and again when they run out, the workflow opens a GitHub issue that @mentions you. GitHub emails you about it.
 - `.github/workflows/refresh-token.yml` renews the 60-day Threads token every Monday.
