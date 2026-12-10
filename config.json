@@ -5,5 +5,5 @@
   "slots": ["08:30", "10:00", "11:30", "13:00", "15:00"],
   "lowStockWarnDays": 3,
   "notifyGithubUser": "Syedhussainsaber",
-  "dryRun": true
+  "dryRun": false
 }
