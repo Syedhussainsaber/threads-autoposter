@@ -91,6 +91,10 @@ async function main() {
   }
   const force = process.argv.includes('--now');
   if (!force && (!slot || doneSlots.has(slot))) { log(`nothing due (slot ${slot || 'none'})`); return; }
+  // Hard minimum gap between any two posts, even when a late run is catching up a slot.
+  const last = posted.length ? Date.parse(posted[posted.length - 1].postedAt) : 0;
+  const sinceLast = (Date.now() - last) / 60000;
+  if (!force && sinceLast < (cfg.minGapMinutes || 0)) { log(`slot ${slot} waiting: last post was ${Math.round(sinceLast)} min ago`); return; }
   if (!left.length) { await checkStock(); return; }
 
   const item = left[0];

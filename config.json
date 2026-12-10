@@ -2,7 +2,8 @@
   "sourceDir": "D:/personal/Claude_Infographics",
   "imageDir": "images",
   "timezone": "America/New_York",
-  "slots": ["07:30", "08:30", "09:30", "10:30", "11:30", "12:30", "14:00", "16:00"],
+  "slots": ["07:00", "09:00", "11:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
+  "minGapMinutes": 120,
   "lowStockWarnDays": 3,
   "notifyGithubUser": "Syedhussainsaber",
   "dryRun": false

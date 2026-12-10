@@ -1,10 +1,10 @@
 [
   {
-    "file": "gravipoint_new_103_business_terms_decoded.png",
+    "file": "gravipoint_new_104_business_plan_anatomy.png",
     "cat": "business",
-    "tag": "Small Business",
-    "text": "6 business terms, explained in plain English 💼\n\nRevenue, profit margin, cash flow, ROI, overhead, break-even.\n\nKnow these and most business conversations get a lot easier.\n\nWhich one would you add to the list?",
-    "len": 209
+    "tag": "Entrepreneurship",
+    "text": "A great business plan fits on a page 📝\n\nProblem. Customers. Offer. Marketing. Finances. Team.\n\nClarity beats length every time.\n\nFounders, which section took you the longest to get right?",
+    "len": 187
   },
   {
     "file": "gravipoint_new_02_what_to_do_first.png",
@@ -77,11 +77,11 @@
     "len": 218
   },
   {
-    "file": "gravipoint_new_104_business_plan_anatomy.png",
+    "file": "gravipoint_new_111_great_product_idea.png",
     "cat": "business",
     "tag": "Entrepreneurship",
-    "text": "A great business plan fits on a page 📝\n\nProblem. Customers. Offer. Marketing. Finances. Team.\n\nClarity beats length every time.\n\nFounders, which section took you the longest to get right?",
-    "len": 187
+    "text": "A great product idea needs to pass three tests 💡\n\nDesirable: people want it.\nFeasible: you can build it.\nViable: it makes money.\n\nMost ideas fail one of these. Which one is hardest for you?",
+    "len": 189
   },
   {
     "file": "gravipoint_new_05_calendar_control_panel.png",
@@ -154,11 +154,11 @@
     "len": 223
   },
   {
-    "file": "gravipoint_new_111_great_product_idea.png",
+    "file": "gravipoint_new_12_business_metrics.png",
     "cat": "business",
-    "tag": "Entrepreneurship",
-    "text": "A great product idea needs to pass three tests 💡\n\nDesirable: people want it.\nFeasible: you can build it.\nViable: it makes money.\n\nMost ideas fail one of these. Which one is hardest for you?",
-    "len": 189
+    "tag": "Small Business",
+    "text": "12 numbers every small business owner should track 📊\n\nGross margin, CAC, customer lifetime value, churn, cash runway and more, with the formula for each.\n\nIf you could only watch one of these, which would it be?",
+    "len": 211
   },
   {
     "file": "gravipoint_new_102_spreadsheet_functions_cheat_sheet.png",
@@ -231,11 +231,11 @@
     "len": 201
   },
   {
-    "file": "gravipoint_new_12_business_metrics.png",
+    "file": "gravipoint_new_24_sales_pipeline_funnel.png",
     "cat": "business",
-    "tag": "Small Business",
-    "text": "12 numbers every small business owner should track 📊\n\nGross margin, CAC, customer lifetime value, churn, cash runway and more, with the formula for each.\n\nIf you could only watch one of these, which would it be?",
-    "len": 211
+    "tag": "Sales",
+    "text": "The sales pipeline in 6 stages 🎯\n\nLead → Qualified → Demo → Proposal → Negotiation → Closed-won.\n\nTrack every deal in one sheet: stage, value, next step, close date.\n\nWhich stage do your deals get stuck in?",
+    "len": 206
   },
   {
     "file": "gravipoint_new_106_project_brief_essentials.png",
@@ -294,11 +294,11 @@
     "len": 219
   },
   {
-    "file": "gravipoint_new_24_sales_pipeline_funnel.png",
+    "file": "gravipoint_new_36_handle_difficult_customer.png",
     "cat": "business",
-    "tag": "Sales",
-    "text": "The sales pipeline in 6 stages 🎯\n\nLead → Qualified → Demo → Proposal → Negotiation → Closed-won.\n\nTrack every deal in one sheet: stage, value, next step, close date.\n\nWhich stage do your deals get stuck in?",
-    "len": 206
+    "tag": "Small Business",
+    "text": "How to handle a difficult customer in 5 steps 🙋\n\nStay calm. Listen fully. Acknowledge the frustration. Solve or escalate. Follow up.\n\nAnd log repeat complaints, they show you what to fix.\n\nWhat's the toughest customer moment you've handled?",
+    "len": 240
   },
   {
     "file": "gravipoint_new_109_spreadsheet_beginner_to_pro.png",
@@ -343,11 +343,11 @@
     "len": 242
   },
   {
-    "file": "gravipoint_new_36_handle_difficult_customer.png",
+    "file": "gravipoint_new_40_content_marketing_loop.png",
     "cat": "business",
-    "tag": "Small Business",
-    "text": "How to handle a difficult customer in 5 steps 🙋\n\nStay calm. Listen fully. Acknowledge the frustration. Solve or escalate. Follow up.\n\nAnd log repeat complaints, they show you what to fix.\n\nWhat's the toughest customer moment you've handled?",
-    "len": 240
+    "tag": "Marketing",
+    "text": "Content marketing is a loop, not a one-off 🔁\n\nResearch what your audience asks → create → publish consistently → measure → improve.\n\nRepeat monthly and do more of what works.\n\nWhich step is weakest in your content right now?",
+    "len": 224
   },
   {
     "file": "gravipoint_new_113_productivity_rules.png",
@@ -385,11 +385,11 @@
     "len": 221
   },
   {
-    "file": "gravipoint_new_40_content_marketing_loop.png",
+    "file": "gravipoint_new_41_hire_or_outsource.png",
     "cat": "business",
-    "tag": "Marketing",
-    "text": "Content marketing is a loop, not a one-off 🔁\n\nResearch what your audience asks → create → publish consistently → measure → improve.\n\nRepeat monthly and do more of what works.\n\nWhich step is weakest in your content right now?",
-    "len": 224
+    "tag": "Small Business",
+    "text": "Hire or outsource? A quick decision guide 🤔\n\nOngoing and core to your business? Hire.\nSpecialist and one-off? Outsource.\nNot core? Use a partner and keep your focus.\n\nFounders, what was your first hire or first outsource?",
+    "len": 221
   },
   {
     "file": "gravipoint_new_13_meeting_that_matters.png",
@@ -427,11 +427,11 @@
     "len": 233
   },
   {
-    "file": "gravipoint_new_41_hire_or_outsource.png",
+    "file": "gravipoint_new_42_where_revenue_goes.png",
     "cat": "business",
     "tag": "Small Business",
-    "text": "Hire or outsource? A quick decision guide 🤔\n\nOngoing and core to your business? Hire.\nSpecialist and one-off? Outsource.\nNot core? Use a partner and keep your focus.\n\nFounders, what was your first hire or first outsource?",
-    "len": 221
+    "text": "Where does your revenue actually go? 💸\n\nIn this example: cost of goods 40%, team 25%, marketing 10%, rent and tools 10%, tax 8%, profit 7%.\n\nSet a profit target up front, not just leftovers.\n\nWhat's the biggest slice in your business?",
+    "len": 234
   },
   {
     "file": "gravipoint_new_14_stop_procrastinating.png",
@@ -469,11 +469,11 @@
     "len": 212
   },
   {
-    "file": "gravipoint_new_42_where_revenue_goes.png",
+    "file": "gravipoint_new_44_customer_journey_funnel.png",
     "cat": "business",
-    "tag": "Small Business",
-    "text": "Where does your revenue actually go? 💸\n\nIn this example: cost of goods 40%, team 25%, marketing 10%, rent and tools 10%, tax 8%, profit 7%.\n\nSet a profit target up front, not just leftovers.\n\nWhat's the biggest slice in your business?",
-    "len": 234
+    "tag": "Marketing",
+    "text": "The customer journey in 5 stages 🧲\n\nAwareness → Interest → Consideration → Purchase → Loyalty.\n\nAt each stage, ask: what does this person need next?\n\nWhere do you lose most of your customers?",
+    "len": 191
   },
   {
     "file": "gravipoint_new_15_project_phases.png",
@@ -511,11 +511,11 @@
     "len": 210
   },
   {
-    "file": "gravipoint_new_44_customer_journey_funnel.png",
+    "file": "gravipoint_new_45_startup_roadmap.png",
     "cat": "business",
-    "tag": "Marketing",
-    "text": "The customer journey in 5 stages 🧲\n\nAwareness → Interest → Consideration → Purchase → Loyalty.\n\nAt each stage, ask: what does this person need next?\n\nWhere do you lose most of your customers?",
-    "len": 191
+    "tag": "Entrepreneurship",
+    "text": "Startup roadmap, idea to launch 🚀\n\nIdea → Validate with real customers → Plan → Build a simple first version → Launch and improve every week.\n\nSkipping validation is the most expensive mistake.\n\nWhich step are you on?",
+    "len": 217
   },
   {
     "file": "gravipoint_new_29_work_from_home_day.png",
@@ -546,11 +546,11 @@
     "len": 217
   },
   {
-    "file": "gravipoint_new_45_startup_roadmap.png",
+    "file": "gravipoint_new_59_hiring_funnel.png",
     "cat": "business",
-    "tag": "Entrepreneurship",
-    "text": "Startup roadmap, idea to launch 🚀\n\nIdea → Validate with real customers → Plan → Build a simple first version → Launch and improve every week.\n\nSkipping validation is the most expensive mistake.\n\nWhich step are you on?",
-    "len": 217
+    "tag": "Small Business",
+    "text": "The hiring funnel in 5 steps 🧑‍💼\n\nSource → Screen → Interview → Offer → Onboard.\n\nAsk every candidate the same structured questions and move fast on offers.\n\nFounders, where does your hiring slow down?",
+    "len": 201
   },
   {
     "file": "gravipoint_new_43_plan_event_countdown.png",
@@ -574,11 +574,11 @@
     "len": 222
   },
   {
-    "file": "gravipoint_new_59_hiring_funnel.png",
+    "file": "gravipoint_new_68_month_end_checklist.png",
     "cat": "business",
     "tag": "Small Business",
-    "text": "The hiring funnel in 5 steps 🧑‍💼\n\nSource → Screen → Interview → Offer → Onboard.\n\nAsk every candidate the same structured questions and move fast on offers.\n\nFounders, where does your hiring slow down?",
-    "len": 201
+    "text": "A month-end checklist for small business owners ✅\n\nSend invoices and chase overdue ones. File receipts. Reconcile the bank. Move tax savings aside. Compare against budget.\n\nDo it in the first week of the month and it stays easy.",
+    "len": 228
   },
   {
     "file": "gravipoint_new_55_goal_setting_cycle.png",
@@ -602,11 +602,11 @@
     "len": 205
   },
   {
-    "file": "gravipoint_new_68_month_end_checklist.png",
+    "file": "gravipoint_new_69_raise_your_prices.png",
     "cat": "business",
     "tag": "Small Business",
-    "text": "A month-end checklist for small business owners ✅\n\nSend invoices and chase overdue ones. File receipts. Reconcile the bank. Move tax savings aside. Compare against budget.\n\nDo it in the first week of the month and it stays easy.",
-    "len": 228
+    "text": "Should you raise your prices? 📈\n\nCosts rising and demand high? Test a small rise on new clients first.\nNot profitable today? Act soon.\nEither way, tell customers in advance.\n\nWhen did you last review your pricing?",
+    "len": 213
   },
   {
     "file": "gravipoint_new_57_spreadsheet_skills.png",
@@ -630,11 +630,11 @@
     "len": 251
   },
   {
-    "file": "gravipoint_new_69_raise_your_prices.png",
+    "file": "gravipoint_new_70_delight_customers.png",
     "cat": "business",
     "tag": "Small Business",
-    "text": "Should you raise your prices? 📈\n\nCosts rising and demand high? Test a small rise on new clients first.\nNot profitable today? Act soon.\nEither way, tell customers in advance.\n\nWhen did you last review your pricing?",
-    "len": 213
+    "text": "9 ways to delight your customers ⭐\n\nReply quickly. Use their name. Be honest on timing. Fix mistakes fast. Say thank you. Follow up after the sale.\n\nHappy customers are your best marketing. What's one small touch that wowed you?",
+    "len": 228
   },
   {
     "file": "gravipoint_new_60_should_you_say_yes.png",
@@ -658,11 +658,11 @@
     "len": 224
   },
   {
-    "file": "gravipoint_new_70_delight_customers.png",
+    "file": "gravipoint_new_71_product_description.png",
     "cat": "business",
-    "tag": "Small Business",
-    "text": "9 ways to delight your customers ⭐\n\nReply quickly. Use their name. Be honest on timing. Fix mistakes fast. Say thank you. Follow up after the sale.\n\nHappy customers are your best marketing. What's one small touch that wowed you?",
-    "len": 228
+    "tag": "Ecommerce",
+    "text": "How to write a product description that sells 🛍️\n\nLead with the benefit. Describe it clearly. Use scannable bullets. Answer likely questions. End with a clear next step.\n\nGood descriptions also reduce returns.",
+    "len": 209
   },
   {
     "file": "gravipoint_new_65_smart_vs_vague_goals.png",
@@ -686,11 +686,11 @@
     "len": 251
   },
   {
-    "file": "gravipoint_new_71_product_description.png",
+    "file": "gravipoint_new_79_customer_feedback_loop.png",
     "cat": "business",
-    "tag": "Ecommerce",
-    "text": "How to write a product description that sells 🛍️\n\nLead with the benefit. Describe it clearly. Use scannable bullets. Answer likely questions. End with a clear next step.\n\nGood descriptions also reduce returns.",
-    "len": 209
+    "tag": "Small Business",
+    "text": "The customer feedback loop 🔁\n\nAsk → collect it in one place → look for patterns → fix the top issues → tell customers what changed.\n\nClosing the loop is the step most businesses skip.\n\nHow do you collect feedback today?",
+    "len": 219
   },
   {
     "file": "gravipoint_new_89_where_24_hours_go.png",
@@ -714,11 +714,11 @@
     "len": 241
   },
   {
-    "file": "gravipoint_new_79_customer_feedback_loop.png",
+    "file": "gravipoint_new_80_launch_a_side_hustle.png",
     "cat": "business",
-    "tag": "Small Business",
-    "text": "The customer feedback loop 🔁\n\nAsk → collect it in one place → look for patterns → fix the top issues → tell customers what changed.\n\nClosing the loop is the step most businesses skip.\n\nHow do you collect feedback today?",
-    "len": 219
+    "tag": "Side Hustle",
+    "text": "Launch a side hustle in 5 steps 🚀\n\nMatch a skill to a real need. Test it with a few people. Set up a name and payments. Win your first customers. Reinvest and grow.\n\nWhat side hustle would you start this year?",
+    "len": 209
   },
   {
     "file": "gravipoint_new_91_weekly_review.png",
@@ -735,11 +735,11 @@
     "len": 222
   },
   {
-    "file": "gravipoint_new_80_launch_a_side_hustle.png",
+    "file": "gravipoint_new_81_social_media_small_business.png",
     "cat": "business",
-    "tag": "Side Hustle",
-    "text": "Launch a side hustle in 5 steps 🚀\n\nMatch a skill to a real need. Test it with a few people. Set up a name and payments. Win your first customers. Reinvest and grow.\n\nWhat side hustle would you start this year?",
-    "len": 209
+    "tag": "Marketing",
+    "text": "9 social media habits for small businesses 📱\n\nKnow your audience. Pick 1 or 2 platforms. Post consistently. Mix teaching, showing, entertaining and selling. Reply to comments.\n\nConsistency beats volume. Which platform works best for you?",
+    "len": 237
   },
   {
     "file": "gravipoint_new_96_eisenhower_matrix.png",
@@ -749,11 +749,11 @@
     "len": 256
   },
   {
-    "file": "gravipoint_new_81_social_media_small_business.png",
+    "file": "gravipoint_new_82_week_of_social_content.png",
     "cat": "business",
     "tag": "Marketing",
-    "text": "9 social media habits for small businesses 📱\n\nKnow your audience. Pick 1 or 2 platforms. Post consistently. Mix teaching, showing, entertaining and selling. Reply to comments.\n\nConsistency beats volume. Which platform works best for you?",
-    "len": 237
+    "text": "Out of content ideas? Plan a week like this 🗓️\n\nMon: teach something.\nTue: behind the scenes.\nWed: a customer story.\nThu: answer an FAQ.\nFri: have some fun.\n\nBatch-create it all on one day.",
+    "len": 189
   },
   {
     "file": "gravipoint_new_99_productivity_myths.png",
@@ -761,13 +761,6 @@
     "tag": "Productivity",
     "text": "4 productivity myths, busted ⚡\n\nMultitasking gets more done. Busy means productive. Longer hours mean more output. Inbox zero is the goal.\n\nAll false. Do fewer things, better, and rest on purpose.\n\nWhich myth do you still fall for?",
     "len": 231
-  },
-  {
-    "file": "gravipoint_new_82_week_of_social_content.png",
-    "cat": "business",
-    "tag": "Marketing",
-    "text": "Out of content ideas? Plan a week like this 🗓️\n\nMon: teach something.\nTue: behind the scenes.\nWed: a customer story.\nThu: answer an FAQ.\nFri: have some fun.\n\nBatch-create it all on one day.",
-    "len": 189
   },
   {
     "file": "gravipoint_new_83_website_dos_donts.png",

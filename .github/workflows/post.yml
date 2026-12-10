@@ -1,8 +1,8 @@
 name: Post to Threads
 on:
   schedule:
-    # Every 15 min (off the busy :00/:15 marks), 11:00-21:59 UTC: covers the 07:30-16:00 US Eastern slots in both EST and EDT.
-    - cron: '7,22,37,52 11-21 * * *'
+    # Every 15 min (off the busy :00/:15 marks), 11:00-02:59 UTC: covers the 07:00-21:00 US Eastern slots in both EST and EDT.
+    - cron: '7,22,37,52 0-2,11-23 * * *'
   workflow_dispatch:
     inputs:
       now:
