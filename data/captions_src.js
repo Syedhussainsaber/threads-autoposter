@@ -17,13 +17,13 @@ Still unsure? Ask what breaks if it waits a week.`],
 Savings rate, net worth, debt-to-income, emergency runway, the rule of 72 and more, each with where to plug your numbers in.
 
 Which one have you never actually calculated for yourself?`],
-["04_business_budget_tree","business","Small Business",`Every business budget comes down to one line: money in minus money out 📊
+["04_business_budget_tree","business","Business Threads",`Every business budget comes down to one line: money in minus money out 📊
 
 Money in: sales revenue + other income.
 Money out: fixed costs + variable costs.
 
 Founders, which side gives you more headaches?`],
-["05_calendar_control_panel","productivity","Career Advice",`Your calendar isn't a record of meetings. It's a control panel 🗓️
+["05_calendar_control_panel","productivity","Journaling",`Your calendar isn't a record of meetings. It's a control panel 🗓️
 
 Sunday, 15 min: plan your top 3.
 All week: protect deep-work hours.
@@ -35,7 +35,7 @@ Do you plan your week, or does your week plan you?`],
 Paycheck gone before month end. No emergency fund. Paying only the card minimum. Avoiding the bank app.
 
 Spot 3 or more? That's your cue to start a simple budget this week.`],
-["07_invoice_must_haves","freelance","Small Business",`Getting paid late often starts with a vague invoice 🧾
+["07_invoice_must_haves","freelance","Business Threads",`Getting paid late often starts with a vague invoice 🧾
 
 Every invoice needs 8 things, from a unique number to clear payment terms like "Net 14".
 
@@ -173,7 +173,7 @@ Which step do most people skip?`],
 Gross margin, CAC, customer lifetime value, churn, cash runway and more, with the formula for each.
 
 If you could only watch one of these, which would it be?`],
-["13_meeting_that_matters","productivity","Career Advice",`How to run a meeting people don't dread 🤝
+["13_meeting_that_matters","productivity","Business Threads",`How to run a meeting people don't dread 🤝
 
 Before: a one-line goal and agenda.
 During: timebox every item, give every action an owner.
@@ -251,7 +251,7 @@ Lead → Qualified → Demo → Proposal → Negotiation → Closed-won.
 Track every deal in one sheet: stage, value, next step, close date.
 
 Which stage do your deals get stuck in?`],
-["25_onboarding_first_90_days","career","Career Advice",`A new hire's first 90 days decide a lot 🧑‍💼
+["25_onboarding_first_90_days","career","Business Threads",`A new hire's first 90 days decide a lot 🧑‍💼
 
 Day 1: welcome and a buddy.
 Week 1: clear goals.
@@ -260,25 +260,25 @@ Day 60: own a real project.
 Day 90: formal review.
 
 How was your best onboarding experience?`],
-["26_online_safety_habits","tech","Cybersecurity",`9 habits that keep you safe online 🔐
+["26_online_safety_habits","tech","Tech Threads",`9 habits that keep you safe online 🔐
 
 Use a password manager. Turn on 2-step login. Update your devices. Think before you click. Back up your files.
 
 Small habits, big protection. Pick two to start this week.`],
-["27_spot_phishing_email","tech","Cybersecurity",`How to spot a phishing email in 5 seconds 🎣
+["27_spot_phishing_email","tech","Tech Threads",`How to spot a phishing email in 5 seconds 🎣
 
 Urgent pressure. An odd sender domain. Attachments you never asked for. Suspicious links. Requests for passwords.
 
 Not sure? Contact the sender through a channel you already trust.
 
 Ever nearly fallen for one?`],
-["28_password_dos_donts","tech","Cybersecurity",`Strong passwords, simplified 🔑
+["28_password_dos_donts","tech","Tech Threads",`Strong passwords, simplified 🔑
 
 Do: 12+ characters, a passphrase of 4 random words, a different one for every account, a password manager.
 Don't: reuse, birthdays, or adding "1!" to an old one.
 
 A long passphrase beats a short complex one.`],
-["29_work_from_home_day","productivity","Career Advice",`A productive work-from-home day, hour by hour 🏠
+["29_work_from_home_day","productivity","Journaling",`A productive work-from-home day, hour by hour 🏠
 
 Start ritual. Deep work with notifications off. A real lunch away from the screen. Batch calls and replies. Switch off properly.
 
@@ -300,31 +300,31 @@ Team rent or team buy, and why?
 Water and food for 3 days. First aid and medicines. A flashlight, power bank and radio. Copies of ID, some cash and spare keys.
 
 Check it twice a year. How ready is yours?`],
-["33_run_great_one_on_one","career","Career Advice",`How to run a 1:1 that people look forward to 🤝
+["33_run_great_one_on_one","career","Business Threads",`How to run a 1:1 that people look forward to 🤝
 
 Shared agenda. Let them lead first. Review progress. Feedback both ways. Agree actions with owners and dates.
 
 Managers, how often do you hold yours?`],
-["34_communicate_clearly","career","Career Advice",`9 ways to communicate more clearly 🗣️
+["34_communicate_clearly","career","Psychology Threads",`9 ways to communicate more clearly 🗣️
 
 Lead with the point. Keep sentences short. Use plain words. Confirm understanding. Follow up in writing.
 
 Clear communication saves time, errors and awkward follow-ups. Which one do you need most?`],
-["35_tax_time_paperwork","finance","Small Business",`Tax time is easier when your papers are in one place 🗂️
+["35_tax_time_paperwork","finance","Business Threads",`Tax time is easier when your papers are in one place 🗂️
 
 Income: pay stubs, invoices, interest.
 Deductions: receipts, donations, training.
 ID: tax ID and last year's return.
 
 Do you sort these yearly or at the last minute?`],
-["36_handle_difficult_customer","business","Small Business Threads",`How to handle a difficult customer in 5 steps 🙋
+["36_handle_difficult_customer","business","Business Threads",`How to handle a difficult customer in 5 steps 🙋
 
 Stay calm. Listen fully. Acknowledge the frustration. Solve or escalate. Follow up.
 
 And log repeat complaints, they show you what to fix.
 
 What's the toughest customer moment you've handled?`],
-["37_give_feedback_that_lands","career","Career Advice",`Feedback that lands vs feedback that stings 💬
+["37_give_feedback_that_lands","career","Business Threads",`Feedback that lands vs feedback that stings 💬
 
 Helpful: specific, soon, about behaviour, with a clear next step.
 Unhelpful: vague, saved for the annual review, personal, in front of others.
@@ -350,7 +350,7 @@ Research what your audience asks → create → publish consistently → measure
 Repeat monthly and do more of what works.
 
 Which step is weakest in your content right now?`],
-["41_hire_or_outsource","business","Small Business Threads",`Hire or outsource? A quick decision guide 🤔
+["41_hire_or_outsource","business","Business Threads",`Hire or outsource? A quick decision guide 🤔
 
 Ongoing and core to your business? Hire.
 Specialist and one-off? Outsource.
@@ -364,7 +364,7 @@ In this example: cost of goods 40%, team 25%, marketing 10%, rent and tools 10%,
 Set a profit target up front, not just leftovers.
 
 What's the biggest slice in your business?`],
-["43_plan_event_countdown","productivity","Small Business Threads",`Plan any event with this countdown 🎉
+["43_plan_event_countdown","productivity","Business Threads",`Plan any event with this countdown 🎉
 
 8 weeks: basics and budget.
 6 weeks: book the essentials.
@@ -393,12 +393,12 @@ Talk it out. Move your body. Protect your sleep. Take real breaks. Limit doomscr
 
 Which one helps you most on a hard day?
 (Not a substitute for professional care.)`],
-["47_public_speaking_confidence","career","Career Advice",`How to deliver a talk with confidence 🎤
+["47_public_speaking_confidence","career","Psychology Threads",`How to deliver a talk with confidence 🎤
 
 Find your one message. Use a simple structure. Practice out loud. Slow down and pause. Welcome questions.
 
 Nerves are normal. What's your trick to calm them?`],
-["48_negotiation_dos_donts","career","Career Advice",`Negotiation do's and don'ts 🤝
+["48_negotiation_dos_donts","career","Business Threads",`Negotiation do's and don'ts 🤝
 
 Do: research, know your walk-away point, listen first, put it in writing.
 Don't: accept the first offer by default or reveal your bottom line early.
@@ -440,19 +440,19 @@ Simple, flexible, and easy to remember.
 
 How close is your lunch today?
 (General guide, not personalised dietary advice.)`],
-["54_welcome_a_new_pet","home","Pets",`Bringing home a new pet? Here's the checklist 🐾
+["54_welcome_a_new_pet","home","Dogs of Threads",`Bringing home a new pet? Here's the checklist 🐾
 
 Food and water suited to their age. A local vet, vaccines and a microchip. A safe home. Daily play and patient training.
 
 Pet parents, what do you wish you'd known on day one?`],
-["55_goal_setting_cycle","productivity","Psychology Threads",`Goals work better as a cycle 🎯
+["55_goal_setting_cycle","productivity","Journaling",`Goals work better as a cycle 🎯
 
 Set one clear goal → plan small weekly steps → act today → review weekly → adjust.
 
 Change the plan, not the goal.
 
 What's one goal you're working on this quarter?`],
-["56_email_or_call","career","Career Advice",`Email or call? Pick the right channel 📞
+["56_email_or_call","career","Business Threads",`Email or call? Pick the right channel 📞
 
 Email: facts, instructions, anything that needs a written record.
 Call: sensitive topics, complex back-and-forth, urgent decisions.
@@ -463,14 +463,14 @@ Rule of thumb: if a thread passes three replies, pick up the phone.`],
 IF logic. Lookups. Pivot tables. Conditional formatting. Data validation. Keyboard shortcuts.
 
 Each one saves hours over a year. Which one do you want to learn next?`],
-["58_email_that_gets_read","career","Career Advice",`How to write an email that actually gets read ✉️
+["58_email_that_gets_read","career","Business Threads",`How to write an email that actually gets read ✉️
 
 A clear subject. A direct opening. One clear ask with a deadline. Keep it short. Close politely.
 
 Read it aloud once before you press send.
 
 What's your biggest email pet peeve?`],
-["59_hiring_funnel","business","Small Business Threads",`The hiring funnel in 5 steps 🧑‍💼
+["59_hiring_funnel","business","Business Threads",`The hiring funnel in 5 steps 🧑‍💼
 
 Source → Screen → Interview → Offer → Onboard.
 
@@ -482,7 +482,7 @@ Founders, where does your hiring slow down?`],
 Does it support your top priorities? Do you have the time and energy? What will you drop to make room?
 
 Saying no kindly is a skill. How do you say no at work?`],
-["61_learn_any_skill","learning","Psychology Threads",`Learn any skill in 5 stages 🧠
+["61_learn_any_skill","learning","Study Threads",`Learn any skill in 5 stages 🧠
 
 Choose one skill and define "good enough". Learn the basics. Practice in short regular sessions. Get feedback. Share it.
 
@@ -495,7 +495,7 @@ Afternoon: skip late caffeine.
 Evening: screens off and one good thing noted.
 
 Which slot needs the most work for you?`],
-["63_eco_friendly_home_habits","home","Gardening Threads",`9 eco-friendly habits that also save money 🌍
+["63_eco_friendly_home_habits","home","Home Decor",`9 eco-friendly habits that also save money 🌍
 
 Switch to LEDs. Fix leaks. Cut food waste. Unplug idle devices. Buy second-hand. Grow some herbs.
 
@@ -505,12 +505,12 @@ Pick three and track them for a month. Which ones do you already do?`],
 Two minutes counts. Attach it to a cue. Lay out your kit the night before. Track it. Celebrate consistency, not perfection.
 
 What's helped you stay consistent?`],
-["65_smart_vs_vague_goals","productivity","Psychology Threads",`"Save more money" isn't a goal. "Save $200 a month for 6 months" is 🎯
+["65_smart_vs_vague_goals","productivity","Journaling",`"Save more money" isn't a goal. "Save $200 a month for 6 months" is 🎯
 
 SMART goals are specific, measurable, achievable, relevant and time-bound.
 
 Rewrite one vague goal below and make it SMART 👇`],
-["66_freelancer_habits","freelance","Small Business Threads",`9 habits of successful freelancers 💼
+["66_freelancer_habits","freelance","Business Threads",`9 habits of successful freelancers 💼
 
 Clear terms in writing. Invoice promptly. Save for tax from every payment. Keep a pipeline. Build a buffer. Schedule rest.
 
@@ -520,19 +520,19 @@ Freelancers, which habit took you longest to learn?`],
 Add up your costs. Pick a target income. Estimate realistic billable hours. Divide and add a buffer. Review every year.
 
 Freelancers, when did you last raise your rate?`],
-["68_month_end_checklist","business","Small Business",`A month-end checklist for small business owners ✅
+["68_month_end_checklist","business","Business Threads",`A month-end checklist for small business owners ✅
 
 Send invoices and chase overdue ones. File receipts. Reconcile the bank. Move tax savings aside. Compare against budget.
 
 Do it in the first week of the month and it stays easy.`],
-["69_raise_your_prices","business","Small Business Threads",`Should you raise your prices? 📈
+["69_raise_your_prices","business","Business Threads",`Should you raise your prices? 📈
 
 Costs rising and demand high? Test a small rise on new clients first.
 Not profitable today? Act soon.
 Either way, tell customers in advance.
 
 When did you last review your pricing?`],
-["70_delight_customers","business","Small Business Threads",`9 ways to delight your customers ⭐
+["70_delight_customers","business","Business Threads",`9 ways to delight your customers ⭐
 
 Reply quickly. Use their name. Be honest on timing. Fix mistakes fast. Say thank you. Follow up after the sale.
 
@@ -542,7 +542,7 @@ Happy customers are your best marketing. What's one small touch that wowed you?`
 Lead with the benefit. Describe it clearly. Use scannable bullets. Answer likely questions. End with a clear next step.
 
 Good descriptions also reduce returns.`],
-["72_split_freelance_payment","freelance","Small Business",`How to split every freelance payment 💸
+["72_split_freelance_payment","freelance","Business Threads",`How to split every freelance payment 💸
 
 Pay yourself 50%. Tax set-aside 25%. Business costs 15%. Savings and buffer 10%.
 
@@ -592,7 +592,7 @@ Unsafe or failing often? Replace it.
 And check the repair fixes the real problem.
 
 What did you last fix instead of replacing?`],
-["79_customer_feedback_loop","business","Small Business Threads",`The customer feedback loop 🔁
+["79_customer_feedback_loop","business","Business Threads",`The customer feedback loop 🔁
 
 Ask → collect it in one place → look for patterns → fix the top issues → tell customers what changed.
 
@@ -604,7 +604,7 @@ How do you collect feedback today?`],
 Match a skill to a real need. Test it with a few people. Set up a name and payments. Win your first customers. Reinvest and grow.
 
 What side hustle would you start this year?`],
-["81_social_media_small_business","business","Marketing",`9 social media habits for small businesses 📱
+["81_social_media_small_business","business","Content Creators",`9 social media habits for small businesses 📱
 
 Know your audience. Pick 1 or 2 platforms. Post consistently. Mix teaching, showing, entertaining and selling. Reply to comments.
 
@@ -624,7 +624,7 @@ Do: a clear headline, fast pages, mobile-friendly design, one main call to actio
 Don't: walls of text, auto-playing video, tiny fonts, too many buttons.
 
 Visitors decide in seconds. What's your biggest website pet peeve?`],
-["84_online_store_launch","business","Small Business Threads",`Launching an online store? Tick these first ✅
+["84_online_store_launch","business","Business Threads",`Launching an online store? Tick these first ✅
 
 Clear photos and honest prices. A secure checkout. Clear shipping and returns. Privacy and refund policies. A launch offer.
 
@@ -654,7 +654,7 @@ Little and often beats one exhausting clean.`],
 Plan 2 to 3 recipes. Shop with a list. Cook the base: grains, proteins, roasted veggies. Portion into stackable containers. Fridge for 3 to 4 days, freezer for longer.
 
 Do you meal prep?`],
-["89_where_24_hours_go","productivity","Psychology Threads",`Where do your 24 hours actually go? ⏰
+["89_where_24_hours_go","productivity","Journaling",`Where do your 24 hours actually go? ⏰
 
 A sample day: sleep 8h, work 8h, chores 3h, meals 2h, leisure 3h.
 
@@ -668,7 +668,7 @@ Gas, electrics or structure? Always a licensed pro.
 Would a mistake be costly or unsafe? Call a pro.
 
 What's your best (or worst) DIY story?`],
-["91_weekly_review","productivity","Career Advice",`The weekly review: 5 steps, every Friday 🗒️
+["91_weekly_review","productivity","Journaling",`The weekly review: 5 steps, every Friday 🗒️
 
 Collect loose notes. Clear what's done. Plan next week. Pick your top 3. Reflect on one win and one lesson.
 
@@ -700,7 +700,7 @@ Week 3: a first small task.
 Day 30: ask for feedback.
 
 What's the best advice you got when starting a job?`],
-["96_eisenhower_matrix","productivity","Business Threads",`The Eisenhower Matrix: sort any task in seconds 🗂️
+["96_eisenhower_matrix","productivity","Journaling",`The Eisenhower Matrix: sort any task in seconds 🗂️
 
 Urgent + important: do it first.
 Important, not urgent: schedule it.

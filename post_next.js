@@ -34,7 +34,12 @@ const toMins = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h 
 
 async function api(method, url, params) {
   const body = new URLSearchParams(params);
-  const res = method === 'GET' ? await fetch(`${url}?${body}`) : await fetch(url, { method, body });
+  // Retry dropped connections. Never retry the publish call: it may have gone through.
+  let res;
+  for (let i = 0; ; i++) {
+    try { res = method === 'GET' ? await fetch(`${url}?${body}`) : await fetch(url, { method, body }); break; }
+    catch (e) { if (i >= 2 || url.endsWith('threads_publish')) throw e; await sleep(5000 * (i + 1)); }
+  }
   const json = await res.json().catch(() => ({}));
   if (!res.ok || json.error) throw new Error(`${res.status} ${JSON.stringify(json.error || json)}`);
   return json;
@@ -75,13 +80,15 @@ async function checkStock() {
 }
 
 async function main() {
+  // Set by gravipoint-pins when Buffer takes over, so the two never post the same thing.
+  if (cfg.paused) { log('paused: posting moved to Buffer'); return; }
   const now = localNow();
   const posted = readJson(POSTED, []);
   const doneSlots = new Set(posted.filter((p) => p.localDay === now.day).map((p) => p.slot));
   // The slot to fill is the latest one that has started. If a cloud run is late it is still
-  // filled, up to 2 hours late; an older missed slot is skipped (its post just moves to the
+  // filled, up to lateMinutes late; an older missed slot is skipped (its post just moves to the
   // next slot), so posts never bunch up.
-  const slot = [...cfg.slots].reverse().find((s) => toMins(s) <= now.mins && now.mins - toMins(s) <= 120);
+  const slot = [...cfg.slots].reverse().find((s) => toMins(s) <= now.mins && now.mins - toMins(s) <= (cfg.lateMinutes || 120));
   const left = remaining();
 
   if (process.argv.includes('--status')) {
