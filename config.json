@@ -13,5 +13,5 @@
   "notifyGithubUser": "Syedhussainsaber",
   "dryRun": false,
   "lateMinutes": 150,
-  "paused": false
+  "paused": true
 }
